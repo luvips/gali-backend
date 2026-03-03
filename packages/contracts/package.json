@@ -1,0 +1,15 @@
+{
+  "name": "@gali/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./movie": "./src/movie.ts",
+    "./movie-detail": "./src/movie-detail.ts",
+    "./credits": "./src/credits.ts"
+  },
+  "peerDependencies": {
+    "zod": "^4.3.6"
+  }
+}
