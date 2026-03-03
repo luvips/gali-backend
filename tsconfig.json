@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@gali/contracts": ["./packages/contracts/src/index.ts"],
+      "@gali/contracts/*": ["./packages/contracts/src/*"]
     }
   },
   "include": [
